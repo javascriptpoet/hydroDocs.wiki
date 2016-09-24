@@ -3,8 +3,7 @@ Describes how to fill the buckets without computer help. Not overfilling the buc
 
 ##What to do
 
-
-* Make sure that the solenoid valve S1 is not open under computer control before or during manual fill.  
+*    Make sure that the solenoid valve S1 is not open under computer control before or during manual fill. 
 This is indicated by the red LED on lower relay board. It comes on when solenoid fill valve S1 is open. 
 If computer decides to start fill/drain cycle during manual fill, dont panic. Wait till buckets are full and do either:  
     * Unplug the computer.  
