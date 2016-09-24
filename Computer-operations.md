@@ -2,10 +2,16 @@
 Describes system operation under computer control.
 
 ##Valve settings
-If a valve is not mentioned it must be closed.
 * [M1](valve diagram) - open
-* [M9](valve diagram) - open
+* [M2](valve diagram) - closed
 * [M3](valve diagram) - open
+* [M4](valve diagram) - closed
+* [M5](valve diagram) - closed
+* [M6](valve diagram) - closed
+* [M7](valve diagram) - closed
+* [M8](valve diagram) - closed
+* [M9](valve diagram) - open
+* [M10](valve diagram) - closed
 
 ##Other considerations
 * Computer must be powered on. That takes plugging both power supplies (arduino supply and relay output supply) in one of the utility power strips. It is best to plug both of them into the same strip to avoid weird failure modes when one of the strips trips.
