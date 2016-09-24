@@ -1,20 +1,30 @@
 #Synopsis
-Describes how to fill the buckets without computer help. Not overfilling the buckets is up to you.
+Describes how to fill the buckets without computer help and without flooding the place.  
+[Normal operations](normalOperation) are presumed before and after this op. If that is not the case, adjust accordingly.
+>**WARNING:  
+if computer starts its fill/drain cycle during manual fill, flooding can occur.**
 
 ##What to do
 
-*    Make sure that the solenoid valve S1 is not open under computer control before or during manual fill. 
+* Make sure that the solenoid valve S1 is not open under computer control before or during manual fill.  
 This is indicated by the red LED on lower relay board. It comes on when solenoid fill valve S1 is open. 
-If computer decides to start fill/drain cycle during manual fill, dont panic. Wait till buckets are full and do either:  
+If computer decides to start fill/drain cycle during manual fill, dont panic. Wait till buckets are full and do one of:  
     * Unplug the computer.  
 Be aware that it will do another fill/drain cycle on restart, so, make sure buckets are empty before that happens.  
-    *  Close valve M9.  
-Make sure to open it when system is put under computer control. 
+    *  Close valve M9 or M1.  
+Make sure to open it when system is put under computer control.
+* Set valves.
+* Wait 12mins.  
+But keep an eye on the red led to make sure computer does not start new fill/drain cycle.
+   
+* Terminate manual fill by closing valve M7. 
 
-    >**WARNING:  
-if computer starts its fill/drain cycle during manual fill, flooding can occur.
-The best way to deal with that possibility is to shutoff valve M9 after 12mins of manual fill. Yes, computer can be turned off and the solenoid valve S1 will close but the flood/drain cycle will be performed on restart, perhaps, needlessly.**
+
 ##Valve settings.
->Only open valves are listed here. The rest are implied closed.
+If a valve is not mentioned below, it must be closed.
 
-* 
+* M1 - open
+* M7 - open
+* M9 - open
+* M3 - does not matter for the fill op but, prbly, needs to be open for the following drain op
+
