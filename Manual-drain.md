@@ -1,7 +1,6 @@
 ##Synopsis
 Describes how to drain the buckets without computer help using the main pump. In case when main pump is not available (e.g. power/pump failure), use [emergency drain](Emergency drain) procedure.
-[Computer operations](Computer operations) are presumed after this op. If that is not the case, adjust accordingly. 
-However, it is presumed that the buckets are flooded at the start of manual drain.  
+It is presumed that the buckets are flooded at the start of manual drain.  
 If computer fill/drain starts during manual drain, no big deal. You can just let it do its thing without any harm.
 >**WARNING:  
 Do not allow the main pump to run dry for too long. It will overheat and burn up.**
