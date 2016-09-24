@@ -1,6 +1,6 @@
 #Synopsis
 Describes how to fill the buckets without computer help and without flooding the place.  
-[Normal operations](normalOperation) are presumed before and after this op. If that is not the case, adjust accordingly.
+[Computer operations](computerOperation) are presumed before and after this op. If that is not the case, adjust accordingly.
 >**WARNING:  
 if computer starts its fill/drain cycle during manual fill, flooding can occur.**
 
