@@ -1,6 +1,6 @@
 ##Synopsis
 Describes how to fill the buckets without computer help and without flooding the place.  
-[Computer operations](Computer operations) are presumed before manual fill is started. If that is not the case, adjust accordingly. However, the buckets must be drained before normal computer operations are restored to avoid flooding.
+The buckets must be drained before normal computer operations are restored to avoid flooding.
 >**WARNING:  
 if computer starts its fill/drain cycle during manual fill, flooding can occur.**
 
@@ -15,16 +15,10 @@ Be aware that it will do another fill/drain cycle on restart, so, make sure buck
 Make sure to open it when system is put under computer control.
 * Set valves.
 * Wait 12mins.  
-But keep an eye on the red led to make sure computer does not start new fill/drain cycle.
+But keep an eye on the red led to note if computer starts new fill/drain cycle.
    
-* Terminate manual fill by closing valve M7. 
+* Terminate manual fill by setting valves for the next operation or [normal computer operation](Computer operation)
 
 
-##Valve settings.
-If a valve is not mentioned below, it must be closed.
-
-* [M1](valve diagram) - open
-* [M7](valve diagram) - open
-* [M9](valve diagram) - open
-* [M3](valve diagram) - does not matter for the fill op but, prbly, needs to be open for the following drain op
+ 
 
