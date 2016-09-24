@@ -1,4 +1,4 @@
-#Synopsis
+##Synopsis
 Describes system operation under computer control.
 
 ##Valve settings
