@@ -5,12 +5,12 @@ Also, the listing order of these dire predictions are not particularly significa
 On the positive side, the system has a lot of built in buffer. The most severe flood will be contained within the room and the plants will survive for 2-3 days without being flooded on the moisture stored in the buckets.
 
 ##The grim list
-* Operator error  
+* **Operator error**  
 Yes, the first item just happens to be most likely and damaging event. In particular, valve manipulations are very error prone. Among variety of unpredictable results of a mistake is flooding the room with the full content of a tank and/or drying the plants to death.  
 Besides expending a lot of money and effort to automate all valve operations the cheapest but, perhaps, not the easiest thing to do is to be extremely careful and focused while operating these valves.
 A great progress can be made in the future by alleviating operator errors.  
 A few possible approaches:
-    * Automating manual valve operations.  
+    * **Automating manual valve operations**  
 This will involve replacing manual valves with a lot of gravity fed solenoid valves at $50 a piece and writing a lot of software to operate them. Not trivial but can be done.
     * Installing sensors for early detection.  
 This is a cheaper alternative but still would require some software to handle alarms and notifications.
