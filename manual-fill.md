@@ -13,6 +13,11 @@ If computer decides to start fill/drain cycle during manual fill, don't panic. W
 Be aware that it will do another fill/drain cycle on restart, so, make sure buckets are empty before that happens.  
     *  Close valve M9 or M1.  
 Make sure to open it when system is put under computer control.
+* Set valves.
+* Wait 12mins.  
+But keep an eye on the red led to note if computer starts new fill/drain cycle.
+   
+* Terminate manual fill by setting valves for the next operation or [normal computer operation](Computer operation)
 
 ##Valve settings
 * [M1](valve diagram) - open
@@ -25,12 +30,5 @@ Make sure to open it when system is put under computer control.
 * [M8](valve diagram) - closed
 * [M9](valve diagram) - open
 * [M10](valve diagram) - closed
-* Set valves.
-* Wait 12mins.  
-But keep an eye on the red led to note if computer starts new fill/drain cycle.
-   
-* Terminate manual fill by setting valves for the next operation or [normal computer operation](Computer operation)
-
-
  
 
