@@ -1,0 +1,2 @@
+##Synopsis
+Manual operations are performed without computer assist, as opposed to [computer operations](Computer operation) , but with the help of the main pump. In case of a power outage the system can still be operated to keep the plants alive.Please, refer to [emergency operations](Emergency operations)
