@@ -12,3 +12,15 @@ Its OK if computer fill/drain cycle kicks in during draining of RO tank. The onl
 
 >**WARNING**  
 To avoid mixing nutrients with RO water, do not open valves [M1 and M2](Valves diagram) at the same time.
+
+##Valve settings
+* [M1](valve diagram) - closed
+* [M2](valve diagram) - open
+* [M3](valve diagram) - closed
+* [M4](valve diagram) - closed
+* [M5](valve diagram) - open
+* [M6](valve diagram) - closed
+* [M7](valve diagram) - closed
+* [M8](valve diagram) - open
+* [M9](valve diagram) - closed
+* [M10](valve diagram) - closed
