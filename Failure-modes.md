@@ -15,7 +15,8 @@ This will involve replacing manual valves with a lot of gravity fed solenoid val
     * Installing sensors for early detection.  
 This is a cheaper alternative but still would require some software to handle alarms and notifications.
 * a leaky manual valve.  
-Not likely but happens. These valves will not catastrophically fail but might develop a slow leak if operated too many times, they are just plastic. The effects can be a slow flooding on the floor, mixing of nutrient solution with RO water or/and slow transfer of RO water into the nutrient tank.
+Not likely but happens. These valves will not catastrophically fail but might develop a slow leak if operated too many times, they are just plastic. The effects can be a slow flooding on the floor, mixing of nutrient solution with RO water or/and slow transfer of RO water into the nutrient tank.  
+A difficult task for computer detection. However, a much easier one if you are a human. Just open valve [M10](Valve diagram) once in a while and see if it is oozing the juice. Make sure to close it before the next flood/drain cycle.
 * solenoid valve ([S1](Valve diagram)) failure  
 not too likely but it would be a bad solenoid and valve would fail to open. Can not be detected directly unless replaced with a very fancy expensive valve. However, a moisture sensor in the bucket can provide an effective alarm before the plants dry up.
 * Power outage.  
