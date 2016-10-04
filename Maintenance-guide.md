@@ -21,7 +21,7 @@ should be desalted at least between the grow cycles but, perhaps once during eac
     The old roots should be removed out of each bucket. It is recommended to dump each bucket onto a screen, clean with tap water and pick whatever roots can be taken out. It is not necessary to get 100% of the roots but accumulation of dead roots thru multiple grow cycles is not a good idea.  
 
 * nutrient tank  
-should be washed with a weak bleach solution and any solid sediment from previous grow removed. If there is an idle time between grow cycles, keep nutrient tank empty, dry and clean but dont forget to take ph and ppm probes out and properly storing them.
+should be washed with a weak bleach solution and any solid sediment from previous grow removed. If there is an idle time between grow cycles, keep nutrient tank empty, dry and clean but dont forget to take ph and ppm probes out and properly store them.
 * lights
 Glass lenses inside light hoods should be cleaned of dust buildup.
 
