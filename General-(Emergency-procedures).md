@@ -17,4 +17,7 @@ Normally, it is best to use the pump when draining the RO or the nutrient tanks 
 However, if the main pump is not available, the tanks can be drained by gravity ([Emergency drain of nutrient tank](Emergency drain of nutrient tank),[Emergency drain of RO tank](Emergency drain of RO tank)), obviously, below the tanks.
 
 ### Manual transfer from RO to nutrient tank
-Again, normally, the [main pump assistance]() should be used  
+Again, normally, the [main pump assistance](Transfer from RO to Nutrient tank) should be used but, if not, just [use a bucket](Emergency transfer from RO to Nutrient tank), of course.
+
+### Manual mixing of nutrient tank
+A gal with a long arm? A ski pole ... ? A kayak paddle? Whatever you use, make sure to mix it when doing [nutrient tank adjustment]
