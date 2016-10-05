@@ -8,3 +8,4 @@
 ###Manual operations  
 no computer but with main pump
 * [Manual drain](manual drain)
+* [readme](readme.md)
