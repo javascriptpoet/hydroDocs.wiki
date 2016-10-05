@@ -8,4 +8,4 @@
 ###Manual operations  
 no computer but with main pump
 * [Manual drain](manual drain)
-* [readme](https://github.com/javascriptpoet/hydroDocs/readme.md)
+* [readme](https://github.com/javascriptpoet/hydroDocs/blob/master/README.md)
